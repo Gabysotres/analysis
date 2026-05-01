@@ -1,0 +1,21 @@
+state,disno,event_date,location,analysis_horizon,viability_status,exclusion_reason,window_start,window_end,pre_years,post_years
+Chiapas,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",short,non_viable,another_earthquake_in_post_period,2015-09-08,2018-09-08,2,1
+Chiapas,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2018-09-17,2,1
+Colima,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",short,non_viable,another_earthquake_in_post_period,2020-09-19,2023-09-19,2,1
+Distrito Federal,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2018-09-17,2,1
+Guerrero,2011-0512-MEX,2011-12-11,Guerrero province,short,non_viable,insufficient_pre_period,2009-12-11,2012-12-11,2,1
+Guerrero,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",short,non_viable,later_than_first_eligible_earthquake_in_state,2012-04-18,2015-04-18,2,1
+Guerrero,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2018-09-17,2,1
+Guerrero,2021-0602-MEX,2021-09-08,Southern Guerrero State,short,non_viable,later_than_first_eligible_earthquake_in_state,2019-09-08,2022-09-08,2,1
+Guerrero,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",short,non_viable,later_than_first_eligible_earthquake_in_state,2020-09-22,2023-09-22,2,1
+Jalisco,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",short,non_viable,another_earthquake_in_post_period,2020-09-19,2023-09-19,2,1
+Mexico,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2018-09-17,2,1
+Mexico,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",short,non_viable,later_than_first_eligible_earthquake_in_state,2020-09-22,2023-09-22,2,1
+Michoacan,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",short,non_viable,another_earthquake_in_post_period,2020-09-19,2023-09-19,2,1
+Michoacan,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",short,non_viable,later_than_first_eligible_earthquake_in_state,2020-09-22,2023-09-22,2,1
+Morelos,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2018-09-17,2,1
+Oaxaca,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",short,non_viable,another_earthquake_in_post_period,2015-09-08,2018-09-08,2,1
+Oaxaca,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,non_viable,another_earthquake_in_post_period,2015-09-17,2018-09-17,2,1
+Oaxaca,2018-0315-MEX,2018-02-16,Oaxaca,short,non_viable,later_than_first_eligible_earthquake_in_state,2016-02-16,2019-02-16,2,1
+Oaxaca,2020-0281-MEX,2020-06-23,South Oaxaca State (Mexico),short,non_viable,later_than_first_eligible_earthquake_in_state,2018-06-23,2021-06-23,2,1
+,2010-0158-MEX,2010-04-04,Mexicali district (Baja California province),short,non_viable,missing_state_mapping,,,2,1

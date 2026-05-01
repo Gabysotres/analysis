@@ -1,0 +1,12 @@
+state,disno,event_date,location,analysis_horizon,viability_status,exclusion_reason,window_start,window_end,pre_years,post_years
+Chiapas,2014-0234-MEX,2014-07-07,Chiapas province,short,viable,,2012-07-07,2015-07-07,2,1
+Colima,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",short,viable,,2020-09-22,2023-09-22,2,1
+Distrito Federal,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",short,viable,,2012-04-18,2015-04-18,2,1
+Guerrero,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",short,viable,,2010-03-20,2013-03-20,2,1
+Jalisco,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",short,viable,,2020-09-22,2023-09-22,2,1
+Mexico,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",short,viable,,2010-03-20,2013-03-20,2,1
+Michoacan,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",short,viable,,2012-04-18,2015-04-18,2,1
+Morelos,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",short,viable,,2012-04-18,2015-04-18,2,1
+Oaxaca,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",short,viable,,2010-03-20,2013-03-20,2,1
+Puebla,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",short,viable,,2015-09-17,2018-09-17,2,1
+Tabasco,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",short,viable,,2015-09-08,2018-09-08,2,1
