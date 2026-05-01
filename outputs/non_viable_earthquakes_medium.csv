@@ -1,0 +1,23 @@
+state,disno,event_date,location,analysis_horizon,viability_status,exclusion_reason,window_start,window_end,pre_years,post_years
+Chiapas,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",medium,non_viable,another_earthquake_in_post_period,2015-09-08,2020-09-08,2,3
+Chiapas,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2020-09-17,2,3
+Colima,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",medium,non_viable,insufficient_post_period,2020-09-19,2025-09-19,2,3
+Colima,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",medium,non_viable,insufficient_post_period,2020-09-22,2025-09-22,2,3
+Distrito Federal,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2020-09-17,2,3
+Guerrero,2011-0512-MEX,2011-12-11,Guerrero province,medium,non_viable,insufficient_pre_period,2009-12-11,2014-12-11,2,3
+Guerrero,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",medium,non_viable,another_earthquake_in_post_period,2010-03-20,2015-03-20,2,3
+Guerrero,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2020-09-17,2,3
+Guerrero,2021-0602-MEX,2021-09-08,Southern Guerrero State,medium,non_viable,insufficient_post_period,2019-09-08,2024-09-08,2,3
+Guerrero,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",medium,non_viable,insufficient_post_period,2020-09-22,2025-09-22,2,3
+Jalisco,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",medium,non_viable,insufficient_post_period,2020-09-19,2025-09-19,2,3
+Jalisco,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",medium,non_viable,insufficient_post_period,2020-09-22,2025-09-22,2,3
+Mexico,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2020-09-17,2,3
+Mexico,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",medium,non_viable,insufficient_post_period,2020-09-22,2025-09-22,2,3
+Michoacan,2022-0623-MEX,2022-09-19,"Colima, Michoacán, Jalisco States",medium,non_viable,insufficient_post_period,2020-09-19,2025-09-19,2,3
+Michoacan,2022-0622-MEX,2022-09-22,"Mexico; Coalcomán Municipality (Michoacán); Colima, Guerrero Jalisco States.",medium,non_viable,insufficient_post_period,2020-09-22,2025-09-22,2,3
+Morelos,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,later_than_first_eligible_earthquake_in_state,2015-09-17,2020-09-17,2,3
+Oaxaca,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",medium,non_viable,another_earthquake_in_post_period,2015-09-08,2020-09-08,2,3
+Oaxaca,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,non_viable,another_earthquake_in_post_period,2015-09-17,2020-09-17,2,3
+Oaxaca,2018-0315-MEX,2018-02-16,Oaxaca,medium,non_viable,another_earthquake_in_post_period,2016-02-16,2021-02-16,2,3
+Oaxaca,2020-0281-MEX,2020-06-23,South Oaxaca State (Mexico),medium,non_viable,later_than_first_eligible_earthquake_in_state,2018-06-23,2023-06-23,2,3
+,2010-0158-MEX,2010-04-04,Mexicali district (Baja California province),medium,non_viable,missing_state_mapping,,,2,3

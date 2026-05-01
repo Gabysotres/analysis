@@ -1,0 +1,10 @@
+state,disno,event_date,location,analysis_horizon,viability_status,exclusion_reason,window_start,window_end,pre_years,post_years
+Chiapas,2014-0234-MEX,2014-07-07,Chiapas province,medium,viable,,2012-07-07,2017-07-07,2,3
+Distrito Federal,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",medium,viable,,2012-04-18,2017-04-18,2,3
+Guerrero,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",medium,viable,,2012-04-18,2017-04-18,2,3
+Mexico,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",medium,viable,,2010-03-20,2015-03-20,2,3
+Michoacan,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",medium,viable,,2012-04-18,2017-04-18,2,3
+Morelos,2014-0127-MEX,2014-04-18,"Guerrero, Morelos, Distrito Federal, Michoacan provinces",medium,viable,,2012-04-18,2017-04-18,2,3
+Oaxaca,2012-0124-MEX,2012-03-20,"Guerrero, Oaxaca, Mexico provinces",medium,viable,,2010-03-20,2015-03-20,2,3
+Puebla,2017-0387-MEX,2017-09-17,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas",medium,viable,,2015-09-17,2020-09-17,2,3
+Tabasco,2017-0382-MEX,2017-09-08,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states",medium,viable,,2015-09-08,2020-09-08,2,3
