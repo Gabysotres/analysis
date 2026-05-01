@@ -3,25 +3,11 @@
 from __future__ import annotations
 
 import json
-import unicodedata
 from typing import Iterable
 
 import pandas as pd
 
-STATE_NAME_MAP = {
-    "baja california": "Baja California",
-    "chiapas": "Chiapas",
-    "colima": "Colima",
-    "distrito federal": "Distrito Federal",
-    "guerrero": "Guerrero",
-    "jalisco": "Jalisco",
-    "mexico": "Mexico",
-    "michoacan": "Michoacan",
-    "morelos": "Morelos",
-    "oaxaca": "Oaxaca",
-    "puebla": "Puebla",
-    "tabasco": "Tabasco",
-}
+from src.mexico_states import normalize_mexico_state_name
 
 
 def filter_mexico_earthquakes(df: pd.DataFrame) -> pd.DataFrame:
@@ -206,10 +192,10 @@ def _extract_states_from_json(raw_value: object) -> set[str]:
 
 
 def _normalize_state_name(value: str) -> str:
-    normalized = unicodedata.normalize("NFKD", value)
-    ascii_text = "".join(char for char in normalized if not unicodedata.combining(char))
-    key = ascii_text.strip().lower()
-    return STATE_NAME_MAP.get(key, value.strip())
+    normalized = normalize_mexico_state_name(value)
+    if normalized is not None:
+        return normalized
+    return value.strip()
 
 
 def _horizon_name(post_years: int) -> str:
