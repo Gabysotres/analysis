@@ -1,0 +1,6 @@
+disnumber,Group,disno,event_date,treated_state_count,affected_states,location
+Disaster_001,Disaster 1,2012-0124-MEX,2012-03-20,2,Mexico; Oaxaca,"Guerrero, Oaxaca, Mexico provinces"
+Disaster_002,Disaster 2,2014-0127-MEX,2014-04-18,3,Distrito Federal; Michoacan; Morelos,"Guerrero, Morelos, Distrito Federal, Michoacan provinces"
+Disaster_003,Disaster 3,2014-0234-MEX,2014-07-07,1,Chiapas,Chiapas province
+Disaster_004,Disaster 4,2017-0382-MEX,2017-09-08,1,Tabasco,"Oaxaca (Juchitan), Chiapas (Cintapala),Tabasco states"
+Disaster_005,Disaster 5,2017-0387-MEX,2017-09-17,1,Puebla,"Puebla (Puebla, Cholula), Morelos (Cuernavaca, Jojutla), Mexico state, Mexico city (Roma, Reforma, Condesa, Narvarte, Napoles, Lindavista), Guerrero, Oaxaca, Chiapas"

@@ -1,0 +1,40 @@
+window=threeyear
+outcome=advertintegrity
+n_obs=1305018
+n_geo_clusters=34
+matched_rows=1305018
+events_with_matches=5
+
+match_audit
+   event_reg  timing  treated_rows_before_timing_match  treated_rows_after_timing_match  control_rows_before_loc_match  matched_rows_after_loc_match  matched_treated_rows  matched_control_rows
+Disaster_001       0                              3118                             3066                          64803                         65743                  3053                 62690
+Disaster_001       1                             22096                            21148                         209961                        218916                 21143                197773
+Disaster_002       0                             69378                            68896                         189117                        253816                 68773                185043
+Disaster_002       1                            106008                           103384                         191803                        287118                103212                183906
+Disaster_003       0                              4644                             4596                         201530                        191496                  4586                186910
+Disaster_003       1                              6193                             5931                         179201                        167886                  5923                161963
+Disaster_004       0                              5463                             1953                         146979                         42339                  1950                 40389
+Disaster_004       1                              2240                              543                          81750                          8126                   542                  7584
+Disaster_005       0                             10330                             4307                         147400                         58741                  4293                 54448
+Disaster_005       1                              6932                             1176                          80835                         10837                  1174                  9663
+
+coefficients
+Coefficient
+loc                 -0.001349
+timing               0.004510
+log_contractvalue   -0.002779
+loc:timing          -0.008780
+
+std_errors
+Coefficient
+loc                  0.000812
+timing               0.003493
+log_contractvalue    0.001105
+loc:timing           0.004277
+
+confidence_intervals
+                       2.5%     97.5%
+loc               -0.003000  0.000302
+timing            -0.002596  0.011616
+log_contractvalue -0.005028 -0.000531
+loc:timing        -0.017482 -0.000078

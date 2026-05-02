@@ -1,0 +1,26 @@
+paper_column,status,source_columns,notes,non_missing_rows,non_missing_rate
+tender_id,direct,contract_id,Direct rename from the harmonized contract identifier.,2457846,1.0
+tender_size,unavailable,,The uploaded Mexico contract files do not carry an above/below threshold field.,0,0.0
+tender_supplyType,derived,procurement_type,"Mapped to the paper taxonomy SUPPLIES, SERVICES, WORKS, and OTHER.",2457846,1.0
+tender_procedureType,derived,procedure_family,"Mapped to OPEN, RESTRICTED, NEGOTIATED_WITHOUT_PUBLICATION, and OTHER.",2457846,1.0
+tender_addressOfImplementation_nuts,derived,normalized_state,Mexico state mapped to a fixed ISO-like state code.,1972219,0.8024176453691566
+tender_bidDeadline,derived,"advert_end_at,contract_opening_at,expediente_deadline_at",Best-available deadline using the agreed fallback order.,2042702,0.8310943810149212
+tender_publications_firstCallForTenderDate,direct,call_publication_at,Direct rename from the contract master call publication field.,2092596,0.8513942696165667
+tender_publications_lastCallForTenderDate,proxy,call_publication_at,"The raw Mexico files do not expose a separate last call date, so the first call date is reused.",2092596,0.8513942696165667
+tender_publications_firstdContractAwardDate,direct,award_at,Direct rename from the contract master award date.,331190,0.13474806802378994
+buyer_buyerType,proxy,"government_order,institution_type",Mapped from Mexico government order and entity type into the paper taxonomy.,2457846,1.0
+buyer_nuts,proxy,"Clave de la UC,Nombre de la UC,Entidad federativa",Proxy state code inferred from expediente UC-state mappings and explicit buyer-name geography where available.,1942460,0.7903098892282104
+buyer_city,unavailable,,The uploaded Mexico files do not carry a clean buyer-city field across years.,0,0.0
+tender_mainCpv,unavailable,,Mexico uses CUCOP rather than CPV; the CUCOP code is kept as a companion field instead.,0,0.0
+lot_bidsCount,unavailable,,Bidder counts are not available in the uploaded structured Mexico files.,0,0.0
+tender_estimatedPrice_EUR,unavailable,,MXN amounts are retained in companion fields rather than mislabeled as EUR.,0,0.0
+tender_finalPrice_EUR,unavailable,,MXN amounts are retained in companion fields rather than mislabeled as EUR.,0,0.0
+buyer_id,direct,uc_code,Direct rename from the contracting unit code.,2457846,1.0
+buyer_name,direct,uc_name,Direct rename from the contracting unit name.,2457846,1.0
+tender_indicator_INTEGRITY_SINGLE_BID,unavailable,,Single-bid indicators remain unavailable until bidder counts are recovered from a real source.,0,0.0
+tender_indicator_INTEGRITY_CALL_FOR_TENDER_PUBLICATION,derived,call_publication_at,Uses the paper convention 0 for risk and 100 for clean cases.,2457846,1.0
+tender_indicator_INTEGRITY_ADVERTISEMENT_PERIOD,derived,"call_publication_at,advert_end_at,contract_opening_at,expediente_deadline_at",Uses the paper convention 0 for periods under 48 days and 100 for periods of 48 days or more.,1179506,0.47989418376904003
+tender_indicator_INTEGRITY_PROCEDURE_TYPE,derived,procedure_family,Uses the paper convention 0 for non-open procedures and 100 for open procedures.,2457846,1.0
+tender_indicator_INTEGRITY_TAX_HAVEN,unavailable,,Tax haven indicators are not available in the uploaded Mexico files.,0,0.0
+treatcon,derived,"normalized_state,viable_earthquakes_short.csv,viable_earthquakes_medium.csv",Treatment equals 1 when the contract state is one of the 8 common viable disaster-state pairs.,2457846,1.0
+disnumber,derived,"normalized_state,viable_earthquakes_short.csv,viable_earthquakes_medium.csv",Paper-style disaster labels assigned chronologically across the 5 selected Mexico events.,1055271,0.4293478924228776

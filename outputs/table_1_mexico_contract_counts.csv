@@ -1,0 +1,7 @@
+Group,disnumber,disno,event_date,affected_states,Number of contracts
+Disaster 1,Disaster_001,2012-0124-MEX,2012-03-20,Mexico; Oaxaca,128699
+Disaster 2,Disaster_002,2014-0127-MEX,2014-04-18,Distrito Federal; Michoacan; Morelos,803631
+Disaster 3,Disaster_003,2014-0234-MEX,2014-07-07,Chiapas,39332
+Disaster 4,Disaster_004,2017-0382-MEX,2017-09-08,Tabasco,30491
+Disaster 5,Disaster_005,2017-0387-MEX,2017-09-17,Puebla,53118
+Total,,,,,1055271
